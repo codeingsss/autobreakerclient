@@ -1,97 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AutoBreaker — Fabric Optimization Client</title>
-  <meta name="description" content="A free, open-source Fabric client mod for Minecraft: FPS presets, QoL modules, motion blur and a fully custom orange-themed settings menu.">
-
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="AB Client. 원하는 화면과 플레이 방식에 맞추는 Minecraft 클라이언트. 전용 런처 개발 중.">
+  <title>AB Client — AutoBreakerClient</title>
+  <link rel="icon" href="assets/discord-logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="nav">
-    <div class="nav-inner">
-      <a class="brand" href="#top">
-        <img src="assets/logo.svg" alt="AutoBreaker logo" class="brand-logo">
-        <span>AutoBreaker</span>
-      </a>
-      <nav>
-        <a href="#features">Features</a>
-        <a href="#install">Install</a>
-        <a href="https://github.com/codeingsss/autobreakerclient">GitHub</a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero" id="top">
-    <div class="hero-inner">
-      <h1>Squeeze every frame out of Minecraft.</h1>
-      <p class="tagline">A free, 100% open-source Fabric client mod — performance presets, quality-of-life
-        modules, motion blur and a fully custom orange-themed settings menu, all in one jar.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/codeingsss/autobreakerclient/releases">Download</a>
-        <a class="btn btn-ghost" href="https://github.com/codeingsss/autobreakerclient">View Source</a>
+<body id="top">
+  <header class="nav"><div class="shell nav-inner">
+    <a class="brand" href="#top" aria-label="AB Client 홈"><span class="brand-mark"><img src="assets/logo.png" alt="" width="52" height="52"></span><span>AB Client</span></a>
+    <nav aria-label="메인 메뉴"><a href="#features">기능</a><a href="#versions">버전</a><a href="#launcher">런처</a><a class="nav-link" href="https://github.com/codeingsss/autobreakerclient">GitHub ↗</a></nav>
+  </div></header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span>AUTOBREAKERCLIENT</p>
+        <h1 id="hero-title">네 플레이에 맞는<br><em>AB Client.</em></h1>
+        <p class="lead">Minecraft에서 필요한 모듈을 고르고, HUD를 배치하고, 설정을 저장해. 깔끔한 화면과 세밀한 제어에 집중했어.</p>
+        <div class="actions"><a class="button primary" href="#launcher">전용 런처 살펴보기 ↗</a><a class="button secondary" href="#features">기능 보기</a></div>
+        <p class="hero-note">1.21.11 개발 빌드 확인 · 1.8.9 / 26.4 작업 중</p>
       </div>
-      <p class="badge-row">
-        <span class="badge">GPL-3.0</span>
-        <span class="badge">Fabric</span>
-        <span class="badge">Minecraft 1.21.11</span>
-      </p>
-    </div>
-  </section>
-
-  <section class="features" id="features">
-    <h2>What's inside</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Extreme Performance</h3>
-        <p>One switch that disables vsync, particles, clouds, shadows and view bobbing, plus a
-          render-distance slider — for when you just want frames.</p>
-      </article>
-      <article class="card">
-        <h3>Quality of Life</h3>
-        <p>Zoom, Full Bright, Auto GG and more — small conveniences built on vanilla's own
-          options, nothing closed-source.</p>
-      </article>
-      <article class="card">
-        <h3>HUD Editor</h3>
-        <p>Drag every HUD element — watermark, FPS, ping, CPS, clock, armor, server address —
-          anywhere on screen, enabled or not.</p>
-      </article>
-      <article class="card">
-        <h3>Motion Blur</h3>
-        <p>Frame-accumulation blur on fast camera movement, built on vanilla's own post-effect
-          pipeline — no shader pack required.</p>
-      </article>
-      <article class="card">
-        <h3>Profiles & Sharing</h3>
-        <p>Save named profiles and auto-load one per server address, or export your whole setup as
-          a single share code for someone else to import — no account, no backend.</p>
-      </article>
-      <article class="card">
-        <h3>Fully Open Source</h3>
-        <p>GPL-3.0, no telemetry, no account, no paywall. Read every line, build it yourself, send
-          a PR.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="install" id="install">
-    <h2>Install</h2>
-    <ol>
-      <li>Install <a href="https://fabricmc.net/use/">Fabric Loader</a> for Minecraft 1.21.11.</li>
-      <li>Grab <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> and
-        <a href="https://modrinth.com/mod/fabric-language-kotlin">Fabric Language Kotlin</a>.</li>
-      <li>Download the latest <a href="https://github.com/codeingsss/autobreakerclient/releases">AutoBreaker release</a>
-        and drop the jar into your <code>mods</code> folder.</li>
-      <li>Launch the game, press <kbd>Right Shift</kbd> to open the menu.</li>
-    </ol>
-  </section>
-
-  <footer>
-    <p>AutoBreaker is licensed under <a href="https://github.com/codeingsss/autobreakerclient/blob/master/LICENSE">GPL-3.0</a>.
-      Not affiliated with Mojang or Microsoft.</p>
-  </footer>
+      <div class="preview" aria-label="AB Client 설정 구성 일러스트">
+        <div class="preview-bar"><span class="preview-brand">AB <b>CLIENT</b></span><span class="preview-dots"><i></i><i></i><i></i></span></div>
+        <div class="preview-body"><div class="preview-side"><span class="selected">Overview</span><span>Performance</span><span>HUD</span><span>Player</span><span>Cosmetic</span></div>
+          <div class="preview-main"><small>YOUR CLIENT, YOUR WAY</small><h2>설정은 네 방식대로.</h2>
+            <div class="preview-row"><span><b>FPS Boost</b><small>성능 설정</small></span><i class="switch on"></i></div>
+            <div class="preview-row"><span><b>Discord RPC</b><small>상태 표시</small></span><i class="switch"></i></div>
+            <div class="preview-row"><span><b>Keystrokes</b><small>HUD 모듈</small></span><i class="switch on"></i></div>
+          </div>
+        </div>
+        <p class="preview-caption">설정 구성을 설명하는 일러스트 · 실제 게임 화면은 개발 중</p>
+      </div>
+    </section>
+    <section id="features" class="section shell" aria-labelledby="features-title">
+      <div class="section-head"><p class="eyebrow">THE CLIENT</p><h2 id="features-title">필요한 기능을 한곳에.</h2><p>현재 1.21.11 개발 빌드에 포함된 기능입니다.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-number">01</span><h3>모듈과 바인딩</h3><p>18개 모듈을 켜고 끄며, 모듈별 설정과 키 바인딩을 조정합니다.</p></article>
+        <article class="feature"><span class="feature-number">02</span><h3>내 화면에 맞는 HUD</h3><p>FPS, CPS, Ping, 좌표와 키 입력 등 HUD 요소의 위치와 표시를 설정합니다.</p></article>
+        <article class="feature"><span class="feature-number">03</span><h3>성능 설정</h3><p>FPS Boost 모듈로 시각 옵션을 빠르게 조정합니다. 성능은 PC와 설정에 따라 달라집니다.</p></article>
+        <article class="feature"><span class="feature-number">04</span><h3>연결된 설정 경험</h3><p>OneConfig 기반 메뉴에서 설정을 관리하고 Discord RPC를 선택적으로 켤 수 있습니다.</p></article>
+      </div>
+    </section>
+    <section id="versions" class="section versions-wrap" aria-labelledby="versions-title"><div class="shell versions-inner">
+      <div><p class="eyebrow">VERSION ROADMAP</p><h2 id="versions-title">한 클라이언트,<br>세 가지 목표 버전.</h2><p>각 버전의 게임 API에 맞춰 따로 개발하고 검증합니다.</p></div>
+      <div class="version-list"><div class="version"><strong>1.21.11</strong><span>클라이언트 개발 빌드</span><b class="version-state active">빌드 확인</b></div><div class="version"><strong>1.8.9</strong><span>Raw Input Mouse 포함 예정</span><b class="version-state">어댑터 단계</b></div><div class="version"><strong>26.4</strong><span>최신 버전 지원 준비</span><b class="version-state">어댑터 단계</b></div></div>
+    </div></section>
+    <section id="launcher" class="section shell launcher" aria-labelledby="launcher-title"><div class="launcher-card">
+      <div><p class="eyebrow">AB LAUNCHER</p><h2 id="launcher-title">실행까지 하나의 경험으로.</h2><p>AB 전용 런처를 개발 중입니다. 버전을 선택하고 클라이언트를 설치·업데이트하는 흐름을 이곳에 연결할 예정입니다.</p><div class="actions"><a class="button primary" href="https://github.com/codeingsss/autobreakerclient">개발 현황 보기 ↗</a><span class="coming-soon">전용 런처 개발 중</span></div></div>
+      <div class="launcher-symbol" aria-hidden="true"><img src="assets/logo.png" alt=""></div>
+    </div></section>
+  </main>
+  <footer class="footer shell"><div><strong>AB Client</strong><p>AutoBreakerClient · Minecraft는 Mojang/Microsoft의 상표입니다.</p></div><div class="footer-links"><a href="https://github.com/codeingsss/autobreakerclient">소스 코드</a><a href="https://github.com/codeingsss/autobreakerclient/issues">문제 제보</a></div><p class="attribution">Powered by OneConfig - get OneConfig from the original creators at <a href="https://polyfrost.org/oneconfig">polyfrost.org/oneconfig</a></p></footer>
 </body>
 </html>
